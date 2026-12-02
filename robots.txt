@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://slatex.ai
+Sitemap: https://slatex.ai/sitemap.xml
